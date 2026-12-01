@@ -7,5 +7,5 @@ class Post(models.Model):
     content = models.TextField()
     publish_date = models.DateTimeField(auto_now_add=True)
 
-    def __str__(self):
-        return self.title
+    def __str__(self) -> str:
+        return f'{self.author} - {self.title}'
